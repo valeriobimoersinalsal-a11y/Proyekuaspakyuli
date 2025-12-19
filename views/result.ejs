@@ -1,0 +1,15 @@
+<%- include('partials/header') %>
+
+<div class="card">
+  <h2>Hasil Perhitungan</h2>
+
+  <p><b>Jumlah Sampel (n):</b> <%= result.n %></p>
+  <p><b>Jumlah Cacat (x):</b> <%= result.x %></p>
+  <p><b>Probabilitas:</b> <%= result.prob %></p>
+
+  <hr>
+
+  <a href="/proses">Kembali ke Proses</a>
+</div>
+
+<%- include('partials/footer') %>

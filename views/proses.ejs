@@ -1,0 +1,39 @@
+<%- include('partials/header') %>
+
+<div class="card">
+  <h2>Proses Acceptance Sampling</h2>
+
+  <p>Masukkan parameter untuk menghitung Acceptance Sampling (Binomial).</p>
+
+  <form method="POST" action="/proses">
+    <label>Jumlah Sampel (n)</label>
+    <input type="number" name="n" required>
+
+    <label>Jumlah Cacat (x)</label>
+    <input type="number" name="x" required>
+
+    <label>Proporsi Cacat (p)</label>
+    <input type="number" step="0.01" name="p" required>
+
+    <label>Acceptance Number (c)</label>
+    <input type="number" name="c" required>
+
+    <button type="submit">Hitung</button>
+  </form>
+
+  <hr>
+
+  <h3>Rumus yang Digunakan</h3>
+
+  <p class="rumus">
+    P(X = x) = C(n,x) · p<sup>x</sup> · (1 − p)<sup>n−x</sup>
+  </p>
+
+  <p>
+    Keputusan:
+    <br>✔ DITERIMA jika <b>x ≤ c</b>
+    <br>✖ DITOLAK jika <b>x > c</b>
+  </p>
+</div>
+
+<%- include('partials/footer') %>

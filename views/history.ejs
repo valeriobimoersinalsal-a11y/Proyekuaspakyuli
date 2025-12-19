@@ -1,0 +1,31 @@
+<%- include('partials/header') %>
+
+<div class="card">
+  <h2>History Perhitungan</h2>
+
+  <table border="1" width="100%" cellpadding="5">
+    <tr>
+      <th>No</th>
+      <th>Jumlah Sampel (n)</th>
+      <th>Jumlah Cacat (x)</th>
+      <th>Probabilitas</th>
+    </tr>
+
+    <% if (history && history.length > 0) { %>
+      <% history.forEach((row, index) => { %>
+        <tr>
+          <td><%= index + 1 %></td>
+          <td><%= row.n %></td>
+          <td><%= row.x %></td>
+          <td><%= row.prob %></td>
+        </tr>
+      <% }) %>
+    <% } else { %>
+      <tr>
+        <td colspan="4" align="center">Belum ada data</td>
+      </tr>
+    <% } %>
+  </table>
+</div>
+
+<%- include('partials/footer') %>

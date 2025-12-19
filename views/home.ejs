@@ -1,0 +1,43 @@
+<%- include('partials/header') %>
+
+<div class="card">
+  <h1>ACCEPTANCE SAMPLING</h1>
+
+  <p><b>Valerio Bimo Ersinalsah Kaban</b> (2510312102)</p>
+  <p><b>Adhwa Adiaprana</b> (2510312069)</p>
+  <p><b>Michael Leonardo Damanik</b> (2510312103)</p>
+
+  <br>
+  <p><b>Teknik Industri</b></p>
+  <p><b>UPN "Veteran" Jakarta</b></p>
+  <p><b>2025</b></p>
+
+  <hr>
+
+  <p>
+    Aplikasi Acceptance Sampling menggunakan distribusi Binomial
+    berdasarkan konsep Montgomery.
+  </p>
+
+  <hr>
+
+  <h3>Keterangan Rumus Acceptance Sampling (Binomial)</h3>
+
+  <p class="rumus">
+    P(X = x) = C(n,x) · p<sup>x</sup> · (1 − p)<sup>n−x</sup>
+  </p>
+
+  <ul>
+    <li><b>n</b> = jumlah sampel</li>
+    <li><b>x</b> = jumlah produk cacat</li>
+    <li><b>p</b> = proporsi cacat</li>
+    <li><b>C(n,x)</b> = kombinasi binomial</li>
+  </ul>
+
+  <p>
+    Lot <b>DITERIMA</b> jika <b>x ≤ c</b>,
+    dan <b>DITOLAK</b> jika <b>x > c</b>.
+  </p>
+</div>
+
+<%- include('partials/footer') %>
